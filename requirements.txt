@@ -1,0 +1,5 @@
+yfinance
+pandas
+google-genai
+python-dotenv
+flask
