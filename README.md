@@ -79,6 +79,15 @@ Looking at raw daily stock percentages in isolation can be misleading:
 
 ---
 
+## AI Agent Skill (Agensi.io)
+
+In addition to the Flask web dashboard, MarketPulse's core SQL Traffic Light engine is packaged and published live as an **AI Agent Skill** (**Market Pulse Israeli Tech**) on Agensi.io:
+
+- **Creator Profile & Skill Listing:** [https://www.agensi.io/creators/tomer-keret](https://www.agensi.io/creators/tomer-keret)
+- **Self-Contained Architecture:** Uses an in-memory SQLite database (`:memory:`), embedded company metadata, and the CTE Traffic Light query to output structured JSON signals (`RED`, `YELLOW`, `GREEN`) directly for AI agent consumption.
+
+---
+
 ## Project Structure
 
 ```text
